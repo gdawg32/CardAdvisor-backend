@@ -3,8 +3,6 @@ package com.gauresh.cardadvisor.controller;
 import java.util.List;
 
 import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.gauresh.cardadvisor.entity.CreditCard;
@@ -25,10 +23,5 @@ public class CreditCardController {
         return creditCardService.getAllCards();
     }
 
-    @PostMapping("/cards")
-    public CreditCard createCard(
-            @RequestBody CreditCard card) {
-
-        return creditCardService.saveCard(card);
-    }
+   
 }
